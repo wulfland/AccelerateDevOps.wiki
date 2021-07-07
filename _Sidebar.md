@@ -1,3 +1,3 @@
-> Home
-> > Page 1
-> > Page 2
+> [[Home]]
+> > [[Page 1]]  
+> > [[Page 2]]
