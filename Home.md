@@ -4,7 +4,7 @@
 
 ## Head 2
 
-A link to a [[New Page]]
+A link to a [[New Page]] will be displayed in red until you click the link and the page is automatically created. If you want the link text ti be different from the page name you can use [[this syntax|create-links]]: `[[link text|page name]]`
 
 :+1:
 
