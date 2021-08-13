@@ -1,0 +1,19 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
+# Header 1
+
+toc::[]
+
+Here is a auto generated ToC in `AsciiDoc`.
+
+## Header 1.1
+
+## Header 1.2
+
+# Header 2
+
+## Header 2.1
+
+## Header 2.2
