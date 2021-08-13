@@ -1,12 +1,14 @@
 # Welcome to the AccelerateDevOps wiki!
 
-***
+This is a simple wiki to share content.
 
-## Head 2
+## Linking to pages
 
 A link to a [[New Page]] will be displayed in red until you click the link and the page is automatically created. If you want the link text ti be different from the page name you can use [[this syntax|create-links]]: `[[link text|page name]]`
 
-:+1:
+## Markdown
+
+You can use markdown to format you page - inlcuding images, emoticons :shipit:, and source code.
 
 ```javascript
   nextWhenVisible() {
@@ -18,13 +20,3 @@ A link to a [[New Page]] will be displayed in red until you click the link and t
   }
 ```
 
-***
-
-### Head 3
-
-***
-
-## Head 2
-
-
-***
