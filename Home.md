@@ -4,6 +4,8 @@
 
 ## Head 2
 
+A link to a [[New Page]]
+
 :+1:
 
 ```javascript
